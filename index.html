@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DJ DIVYAN — Official DJ Portfolio &amp; Gig Bookings</title>
+  <meta name="description" content="Your party. My set. Let’s make it loud. Explore DJ Divyan's mixes, live experience, availability calendar, and book your next event." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Pure Black Background with Dancing Crowd, Spinning Disco Ball & Falling Sparkles -->
+  <div class="bg-ambient" aria-hidden="true">
+    <img src="assets/crowd-dancing.jpg" alt="" class="crowd-bg-img" />
+    <canvas id="discoBgCanvas" class="disco-bg-canvas"></canvas>
+  </div>
+
+  <main>
+    <!-- FIRST VIEWPORT / HERO: LEFT (LOGO -> PHOTO -> WORDS) | RIGHT (3 HEAVY-DETAIL MIXERS) -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <!-- LEFT SIDE: DJ DIVYAN LOGO -> PICTURE -> ALL WORDS -->
+        <div class="hero-left">
+          <!-- Custom Emblem Logo Matching Attached Reference + Heavy-Detail Spinning Headphones -->
+          <div class="brand-lockup" aria-label="DJ Divyan">
+            <svg class="dj-divyan-logo" viewBox="6 24 548 162" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DJ DIVYAN Logo">
+              <defs>
+                <linearGradient id="chromeText" x1="0" y1="30" x2="0" y2="165" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FFFFFF" />
+                  <stop offset="48%" stop-color="#E5E7EB" />
+                  <stop offset="52%" stop-color="#CBD5E1" />
+                  <stop offset="100%" stop-color="#94A3B8" />
+                </linearGradient>
+                <linearGradient id="crimsonBevel" x1="215" y1="68" x2="265" y2="145" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FF3B3B" />
+                  <stop offset="55%" stop-color="#DC2626" />
+                  <stop offset="100%" stop-color="#7F1D1D" />
+                </linearGradient>
+                <filter id="redGlow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feDropShadow dx="0" dy="0" stdDeviation="3.5" flood-color="#EF4444" flood-opacity="0.85" />
+                </filter>
+                <filter id="logoShadow" x="-10%" y="-10%" width="120%" height="125%">
+                  <feDropShadow dx="3" dy="5" stdDeviation="3" flood-color="#000000" flood-opacity="0.9" />
+                </filter>
+              </defs>
+
+              <!-- "DJ" angled italic metallic lettering -->
+              <g filter="url(#logoShadow)">
+                <!-- D -->
+                <path d="M97 44 H134 C144 44 148 49 145 58 L142 66 C139 74 132 77 121 77 H86 L97 44 Z M105 52 L99 69 H121 C126 69 129 67 131 63 L133 58 C134 54 132 52 127 52 H105 Z" fill="url(#chromeText)" />
+                <!-- J -->
+                <path d="M160 44 H176 L167 70 C164 78 158 81 148 81 H133 L136 72 H147 C152 72 154 70 156 66 L160 44 Z" fill="url(#chromeText)" />
+              </g>
+
+              <!-- Top Equalizer Line & Crimson Bars -->
+              <line x1="196" y1="60" x2="245" y2="60" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" opacity="0.85" />
+              <line x1="378" y1="60" x2="430" y2="60" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" opacity="0.85" />
+              <g filter="url(#redGlow)" class="logo-eq-bars">
+                <rect x="252" y="55" width="3.5" height="10" rx="1.5" fill="#DC2626" />
+                <rect x="260" y="50" width="3.5" height="20" rx="1.5" fill="#EF4444" />
+                <rect x="268" y="45" width="3.5" height="28" rx="1.5" fill="#EF4444" />
+                <rect x="276" y="52" width="3.5" height="16" rx="1.5" fill="#DC2626" />
+                <rect x="284" y="40" width="4" height="34" rx="1.5" fill="#FF3B3B" />
+                <rect x="293" y="48" width="3.5" height="22" rx="1.5" fill="#EF4444" />
+                <rect x="301" y="34" width="4.5" height="40" rx="1.8" fill="#FF4D4D" />
+                <rect x="310" y="43" width="3.5" height="28" rx="1.5" fill="#EF4444" />
+                <rect x="318" y="28" width="4.5" height="48" rx="1.8" fill="#FF2E2E" />
+                <rect x="327" y="41" width="3.5" height="30" rx="1.5" fill="#EF4444" />
+                <rect x="335" y="47" width="3.5" height="22" rx="1.5" fill="#DC2626" />
+                <rect x="343" y="38" width="4" height="34" rx="1.5" fill="#FF3B3B" />
+                <rect x="352" y="49" width="3.5" height="19" rx="1.5" fill="#EF4444" />
+                <rect x="360" y="53" width="3.5" height="13" rx="1.5" fill="#DC2626" />
+                <rect x="368" y="56" width="3.5" height="8" rx="1.5" fill="#B91C1C" />
+              </g>
+
+              <!-- Sparkle star accent like reference -->
+              <path d="M188 73 L191 66 L194 73 L201 76 L194 79 L191 86 L188 79 L181 76 Z" fill="#FFFFFF" opacity="0.9" />
+
+              <!-- Main Sharp "DIVYAN" Lettering -->
+              <g filter="url(#logoShadow)">
+                <!-- D (sharp spear top sweep + bottom spike) -->
+                <path d="M12 79 L126 79 C155 79 169 92 162 117 C155 142 132 153 102 153 H64 L48 176 L54 149 L62 103 L42 93 L12 79 Z M89 102 L82 133 H103 C119 133 128 128 131 117 C134 106 127 102 111 102 H89 Z" fill="url(#chromeText)" />
+                <!-- I -->
+                <path d="M174 87 H204 L192 149 H162 L174 87 Z" fill="url(#chromeText)" />
+                <!-- V (with crimson inner bevel on right-slash fold matching attached logo) -->
+                <path d="M210 85 H238 L250 130 L282 78 H309 L257 156 L236 156 L210 85 Z" fill="url(#chromeText)" />
+                <path d="M250 130 L282 78 H297 L256 144 Z" fill="url(#crimsonBevel)" />
+                <!-- Y (deep sharp tail spike) -->
+                <path d="M308 87 H336 L345 113 L370 87 H399 L352 134 L334 182 L318 178 L328 133 L308 87 Z" fill="url(#chromeText)" />
+                <!-- A -->
+                <path d="M406 87 H434 L452 149 H425 L421 137 H393 L384 149 H358 L406 87 Z M415 106 L402 124 H419 L415 106 Z" fill="url(#chromeText)" />
+                <!-- N (sharp bottom-right fang) -->
+                <path d="M457 87 H481 L508 123 L515 87 H541 L529 167 L509 149 L482 114 L475 149 H451 L457 87 Z" fill="url(#chromeText)" />
+              </g>
+
+              <!-- Crimson Underline Bar & Diagonal Hash Marks -->
+              <g filter="url(#redGlow)">
+                <path d="M98 158 H318 L324 152 H516 V155 H326 L320 162 H92 Z" fill="#EF4444" />
+                <polygon points="366,162 378,162 371,173 359,173" fill="#EF4444" />
+                <polygon points="384,162 396,162 389,173 377,173" fill="#EF4444" />
+                <polygon points="402,162 414,162 407,173 395,173" fill="#EF4444" />
+                <polygon points="420,162 432,162 425,173 413,173" fill="#EF4444" />
+              </g>
+            </svg>
+
+            <!-- WHITE CURSOR-CONTROLLABLE STUDIO HEADPHONES -->
+            <div class="headphone-spinner-hero" title="Move cursor or drag to rotate DJ headphones">
+              <img src="assets/headphones-white.png" alt="Interactive White Studio DJ Headphones" class="headphones-real-img" />
+            </div>
+          </div>
+
+          <!-- FULL-LENGTH DJ PHOTO CUTOUT (ONLY DJ, LAPTOP & MIXER) -->
+          <div class="photo-stage">
+            <img src="assets/dj-divyan.png" alt="DJ Divyan performing live on Pioneer controller" id="djProfileImg" class="hero-dj-photo" />
+            <p class="hero-services-line">Weddings &bull; Corporate &bull; Clubs &bull; Private Parties</p>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE (OPPOSITE PICTURE & WORDS): REALISTIC DDJ-FLX4 MIXERS + ABOUT ME / DJING / BOOKINGS -->
+        <aside class="hero-right" aria-label="DJ Mixer Navigation">
+          <div class="mixer-rack">
+            <!-- DDJ-FLX4 Mixer 1: About me -->
+            <a href="#about" class="mixer-card" data-channel="1">
+              <div class="mini-mixer flx4-unit" aria-hidden="true">
+                <img src="assets/flx4-controller.png" alt="" class="flx4-img" />
+                <span class="flx4-led-pulse flx4-led-ch1"></span>
+              </div>
+              <div class="mixer-info">
+                <h2>ABOUT ME</h2>
+              </div>
+            </a>
+
+            <!-- DDJ-FLX4 Mixer 2: DJing -->
+            <a href="#djing" class="mixer-card" data-channel="2">
+              <div class="mini-mixer flx4-unit" aria-hidden="true">
+                <img src="assets/flx4-controller.png" alt="" class="flx4-img" />
+                <span class="flx4-led-pulse flx4-led-ch2"></span>
+              </div>
+              <div class="mixer-info">
+                <h2>DJING</h2>
+              </div>
+            </a>
+
+            <!-- DDJ-FLX4 Mixer 3: Bookings -->
+            <a href="#bookings" class="mixer-card mixer-card-highlight" data-channel="3">
+              <div class="mini-mixer flx4-unit" aria-hidden="true">
+                <img src="assets/flx4-controller.png" alt="" class="flx4-img" />
+                <span class="flx4-led-pulse flx4-led-ch3"></span>
+              </div>
+              <div class="mixer-info">
+                <h2>BOOKINGS</h2>
+              </div>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT ME & DJING EXPERIENCE SECTION -->
+    <section id="about" class="section-block">
+      <div class="container two-col-grid">
+        <!-- About Me Panel -->
+        <article class="studio-card" id="aboutDetails">
+          <div class="card-header">
+            <h3>Who is DJ Divyan?</h3>
+          </div>
+          <p class="card-lead">
+            I’m <strong>Divyan</strong>—a 3rd-year engineering student from <strong>Chennai</strong> and a dedicated freelance DJ with <strong>1.5 years of hands-on live experience</strong>. Performing on <strong>VirtualDJ</strong> with my <strong>Pioneer DDJ-400</strong> controller, I turn every celebration into a high-energy floor that keeps guests dancing nonstop.
+          </p>
+          <p class="card-body">
+            From high-voltage <strong>Kollywood</strong> Tamil weddings, college culturals, and bachelor parties to vibrant <strong>Bollywood</strong> wedding festivities—including Sangeet, Haldi, Mayra, Ring Ceremonies, Mehandi, and Baraat—I blend precision beatmatching with crowd-first track selection. While I haven’t stepped into the <strong>club and corporate</strong> circuits yet, I am actively looking for opportunities in both spaces and am ready to make every opportunity count.
+          </p>
+
+          <div class="details-grid">
+            <div class="detail-item">
+              <span class="detail-label">Base &amp; Profile</span>
+              <span class="detail-value">Chennai • 3rd-Yr Engineering Student &amp; Freelance DJ</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Setup &amp; Software</span>
+              <span class="detail-value">Pioneer DDJ-400 Controller • VirtualDJ</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Kollywood Events</span>
+              <span class="detail-value">Tamil Weddings • College Culturals • Bachelor Parties</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Bollywood &amp; Next Goal</span>
+              <span class="detail-value">Sangeet, Haldi, Mayra, Ring, Mehandi, Baraat • Open for Club &amp; Corporate</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- DJing & Experience Panel -->
+        <article class="studio-card" id="djing">
+          <div class="card-header">
+            <h3>Booth Credentials &amp; Craft</h3>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <span class="stat-num">1.5+ Yrs</span>
+              <span class="stat-label">Freelance DJing</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">DDJ-400</span>
+              <span class="stat-label">VirtualDJ Rig</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Live Mixing</span>
+            </div>
+          </div>
+
+          <ul class="exp-list">
+            <li>
+              <div class="exp-dot"></div>
+              <div>
+                <h4>Kollywood Celebrations &amp; Campus Culturals</h4>
+                <p>Delivering packed dancefloors for Tamil weddings, energetic college cultural fests, and unforgettable bachelor parties.</p>
+              </div>
+            </li>
+            <li>
+              <div class="exp-dot"></div>
+              <div>
+                <h4>Bollywood Ceremonies &amp; Grand Entrances</h4>
+                <p>Curating custom sets for Sangeet nights, Haldi, Mayra, Ring Ceremonies, Mehandi functions, and high-energy Baraats.</p>
+              </div>
+            </li>
+            <li>
+              <div class="exp-dot"></div>
+              <div>
+                <h4>Seeking Club &amp; Corporate Opportunities</h4>
+                <p>Disciplined preparation, clean transitions, and full commitment—ready to bring fresh energy to club nights and corporate events.</p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="audio-setup-block">
+            <div class="setup-block-head">
+              <span class="detail-label">Audio Setup System (Available If Needed)</span>
+              <p>Complete sound &amp; production packages available on request across three categories:</p>
+            </div>
+            <div class="setup-tiers-grid">
+              <div class="setup-tier-card">
+                <span class="tier-badge">TIER 01</span>
+                <h5>Basic Setup</h5>
+                <p>Clean, punchy sound for house parties, Haldi, Mehandi &amp; intimate gatherings.</p>
+              </div>
+              <div class="setup-tier-card">
+                <span class="tier-badge">TIER 02</span>
+                <h5>Normal Setup</h5>
+                <p>Full-range event audio &amp; lighting for weddings, Sangeet &amp; college culturals.</p>
+              </div>
+              <div class="setup-tier-card setup-tier-featured">
+                <span class="tier-badge">TIER 03</span>
+                <h5>Honey Comb Setup</h5>
+                <p>High-impact signature sound with hexagonal honey comb stage lighting.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EVENT PHOTOS & LIVE SET VIDEOS (SINGLE COMPACT SLIDE) -->
+    <section id="mixes" class="section-block media-compact-section">
+      <div class="container">
+        <div class="showcase-two-col">
+          <!-- Left Panel: Event Photos Slider -->
+          <div class="studio-card media-panel">
+            <div class="media-panel-header">
+              <div>
+                <h3>Event Photos</h3>
+              </div>
+              <div class="slide-controls">
+                <span class="slide-counter" id="photoCounter">1 / 7</span>
+                <button type="button" class="cal-nav-btn" id="prevPhotoBtn" aria-label="Previous Event Photo">&lsaquo;</button>
+                <button type="button" class="cal-nav-btn" id="nextPhotoBtn" aria-label="Next Event Photo">&rsaquo;</button>
+              </div>
+            </div>
+
+            <figure class="photo-stage-card" id="activePhotoStage" data-src="assets/event-photo-1.jpg" data-caption="Outdoor Wedding Stage &amp; VirtualDJ Console">
+              <img src="assets/event-photo-1.jpg" alt="Outdoor wedding stage setup with VirtualDJ laptop and controller" id="activePhotoImg" />
+              <figcaption>
+                <span class="clip-badge" id="activePhotoBadge">WEDDING STAGE</span>
+                <strong id="activePhotoTitle">Live Reception Setup</strong>
+              </figcaption>
+            </figure>
+
+            <div class="photo-thumbs-strip" id="photoThumbsStrip" aria-label="Select Event Photo">
+              <button type="button" class="thumb-btn active" data-index="0" data-src="assets/event-photo-1.jpg" data-badge="WEDDING STAGE" data-title="Live Reception Setup" data-caption="Outdoor Wedding Stage &amp; VirtualDJ Console">
+                <img src="assets/event-photo-1.jpg" alt="Live Reception Setup" />
+              </button>
+              <button type="button" class="thumb-btn" data-index="1" data-src="assets/event-photo-2.jpg" data-badge="LOUNGE SET" data-title="Bar Night Console" data-caption="Lounge &amp; Bar Booth Setup">
+                <img src="assets/event-photo-2.jpg" alt="Bar Night Console" />
+              </button>
+              <button type="button" class="thumb-btn" data-index="2" data-src="assets/event-photo-3.jpg" data-badge="CHENNAI" data-title="101 Resto Bar" data-caption="101 Resto Bar — Chennai">
+                <img src="assets/event-photo-3.jpg" alt="101 Resto Bar" />
+              </button>
+              <button type="button" class="thumb-btn" data-index="3" data-src="assets/event-photo-4.jpg" data-badge="LIVE FOCUS" data-title="Behind the Decks" data-caption="DJ Divyan — Behind the Decks">
+                <img src="assets/event-photo-4.jpg" alt="Behind the Decks" />
+              </button>
+              <button type="button" class="thumb-btn" data-index="4" data-src="assets/event-photo-5.jpg" data-badge="BOLLYWOOD" data-title="Bollywood Evening" data-caption="Bollywood Evening — Wedding Celebration">
+                <img src="assets/event-photo-5.jpg" alt="Bollywood Evening" />
+              </button>
+              <button type="button" class="thumb-btn" data-index="5" data-src="assets/event-photo-6.jpg" data-badge="CROWD ENERGY" data-title="Nonstop Dancefloor" data-caption="Live Floor Energy &amp; Pioneer DJ Console">
+                <img src="assets/event-photo-6.jpg" alt="Nonstop Dancefloor" />
+              </button>
+              <button type="button" class="thumb-btn" data-index="6" data-src="assets/event-photo-7.jpg" data-badge="COLLEGE CULTURAL" data-title="Abhigyan ’26" data-caption="Abhigyan '26 — College Cultural Symposium">
+                <img src="assets/event-photo-7.jpg" alt="Abhigyan 26" />
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Panel: Live Set Video Slider -->
+          <div class="studio-card media-panel">
+            <div class="media-panel-header">
+              <div>
+                <h3>Live Set</h3>
+              </div>
+              <div class="slide-controls">
+                <span class="slide-counter" id="videoCounter">1 / 3</span>
+                <button type="button" class="cal-nav-btn" id="prevVideoBtn" aria-label="Previous Live Set Video">&lsaquo;</button>
+                <button type="button" class="cal-nav-btn" id="nextVideoBtn" aria-label="Next Live Set Video">&rsaquo;</button>
+              </div>
+            </div>
+
+            <div class="video-stage-card">
+              <video id="liveSetVideo" controls playsinline preload="metadata" src="assets/live-set-1.mp4"></video>
+            </div>
+
+            <div class="video-tabs-strip" id="videoTabsStrip" aria-label="Select Live Set Video">
+              <button type="button" class="video-tab-btn active" data-index="0" data-src="assets/live-set-1.mp4">
+                <span class="clip-badge">VIDEO 01</span>
+                <strong>Live Set Clip 01</strong>
+              </button>
+              <button type="button" class="video-tab-btn" data-index="1" data-src="assets/live-set-2.mp4">
+                <span class="clip-badge">VIDEO 02</span>
+                <strong>Live Set Clip 02</strong>
+              </button>
+              <button type="button" class="video-tab-btn" data-index="2" data-src="assets/live-set-3.mp4">
+                <span class="clip-badge">VIDEO 03</span>
+                <strong>Live Set Clip 03</strong>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKINGS: AVAILABILITY CALENDAR (OWNER-EDITABLE GREEN/RED) + BOOKING REQUEST FORM -->
+    <section id="bookings" class="section-block bookings-section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <h2>Availability Calendar &amp; Gig Request</h2>
+          </div>
+          <div class="legend-pills">
+            <span class="legend-item"><span class="dot-green"></span> Available</span>
+            <span class="legend-item"><span class="dot-red"></span> Booked</span>
+          </div>
+        </div>
+
+        <div class="bookings-grid">
+          <!-- Availability Calendar -->
+          <div class="studio-card calendar-card">
+            <div class="calendar-toolbar">
+              <div class="cal-month-nav">
+                <button type="button" class="cal-nav-btn" id="prevMonthBtn" aria-label="Previous Month">&lsaquo;</button>
+                <h3 id="calMonthLabel">December 2026</h3>
+                <button type="button" class="cal-nav-btn" id="nextMonthBtn" aria-label="Next Month">&rsaquo;</button>
+              </div>
+
+              <button type="button" class="owner-lock-btn" id="ownerToggleBtn">
+                <span id="ownerLockIcon">🔒</span>
+                <span id="ownerLockText">Owner Edit</span>
+              </button>
+            </div>
+
+            <!-- Owner-only Edit Controls (Hidden unless unlocked by DJ Divyan) -->
+            <div class="owner-panel" id="ownerPanel" hidden>
+              <div class="owner-panel-top">
+                <span class="owner-badge">OWNER MODE ACTIVE — CLICK ANY DATE TO PAINT</span>
+                <div class="owner-paint-modes">
+                  <button type="button" class="paint-btn active" data-paint="toggle">Toggle 🟢/🔴</button>
+                  <button type="button" class="paint-btn" data-paint="available">🟢 Paint Available</button>
+                  <button type="button" class="paint-btn" data-paint="booked">🔴 Paint Booked</button>
+                </div>
+              </div>
+              <div class="owner-panel-actions">
+                <button type="button" class="mini-action-btn" id="changePinBtn">Change Owner PIN</button>
+                <button type="button" class="mini-action-btn" id="exportCalBtn">Export Schedule</button>
+                <button type="button" class="mini-action-btn" id="lockOwnerBtn">Lock Calendar</button>
+              </div>
+              <div class="owner-requests-wrap">
+                <div class="owner-requests-head">
+                  <span class="owner-badge">BOOKING REQUESTS INBOX</span>
+                  <span class="slide-counter" id="ownerReqCount">0 pending</span>
+                </div>
+                <div class="owner-requests-list" id="ownerRequestsList"></div>
+              </div>
+            </div>
+
+            <div class="cal-weekdays" aria-hidden="true">
+              <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+            </div>
+            <div class="cal-days" id="calDaysGrid" role="grid" aria-label="Availability Calendar"></div>
+
+            <p class="cal-helper" id="calHelperText">
+              Click any <strong>green</strong> date to select it for your booking request. Only DJ Divyan can unlock and edit calendar dates.
+            </p>
+          </div>
+
+          <!-- Booking Request Form -->
+          <div class="studio-card form-card">
+            <div class="card-header">
+              <h3>Send a Booking Request</h3>
+              <p class="form-sub">Lock in your date—I’ll reply within 24 hours with a tailored quote.</p>
+            </div>
+
+            <form id="bookingForm" class="booking-form">
+              <div class="form-row">
+                <label>
+                  <span>Your Name *</span>
+                  <input type="text" id="clientName" name="clientName" placeholder="e.g., Arjun Mehta" required />
+                </label>
+                <label>
+                  <span>Email or WhatsApp *</span>
+                  <input type="text" id="clientContact" name="clientContact" placeholder="you@email.com / +91 ..." required />
+                </label>
+              </div>
+
+              <div class="form-row">
+                <label>
+                  <span>Selected Event Date *</span>
+                  <input type="date" id="eventDate" name="eventDate" required />
+                </label>
+                <label>
+                  <span>Event Type *</span>
+                  <select id="eventType" name="eventType" required>
+                    <option value="Tamil / Kollywood Wedding">Tamil / Kollywood Wedding</option>
+                    <option value="Bollywood Wedding / Sangeet / Haldi / Baraat">Bollywood Wedding / Sangeet / Haldi / Baraat</option>
+                    <option value="College Cultural / Fest">College Cultural / Fest</option>
+                    <option value="Bachelor / Private Party">Bachelor / Private Party</option>
+                    <option value="Club Night">Club Night</option>
+                    <option value="Corporate Event">Corporate Event</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="form-row">
+                <label>
+                  <span>Audio Setup Needed</span>
+                  <select id="audioSetup" name="audioSetup">
+                    <option value="DJ Only (Venue Provides Sound)">DJ Only (Venue Provides Sound)</option>
+                    <option value="Basic Setup">Basic Setup</option>
+                    <option value="Normal Setup">Normal Setup</option>
+                    <option value="Honey Comb Setup">Honey Comb Setup</option>
+                  </select>
+                </label>
+                <label>
+                  <span>Venue &amp; City *</span>
+                  <input type="text" id="eventVenue" name="eventVenue" placeholder="Venue / Area / Chennai" required />
+                </label>
+              </div>
+
+              <label>
+                <span>Estimated Crowd &amp; Music Notes</span>
+                <textarea id="eventNotes" name="eventNotes" rows="3" placeholder="Crowd size, Kollywood/Bollywood mix preferences, event timing..."></textarea>
+              </label>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Request Booking</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+              </button>
+            </form>
+
+            <div class="booking-confirmation" id="bookingConfirmation" hidden>
+              <div class="confirm-icon">✓</div>
+              <h4>Booking Request Ready to Send!</h4>
+              <p id="confirmSummary"></p>
+              <p class="payment-note">Note: Payment details will be shared by the DJ himself once your date &amp; event details are confirmed.</p>
+              <div class="confirm-actions">
+                <a href="https://wa.me/918015407748" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="whatsappSendBtn">Send via WhatsApp</a>
+                <a href="mailto:ddivyan283@gmail.com" class="btn btn-secondary" id="emailSendBtn">Send via Email</a>
+                <button type="button" class="btn btn-secondary" id="copyBookingBtn">Copy Inquiry</button>
+                <button type="button" class="btn btn-secondary" id="newRequestBtn">New Request</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER: SOCIAL LINKS & CONTACT -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-row">
+          <span class="footer-wordmark">DJ DIVYAN</span>
+        </div>
+        <p>“Your party. My set. Let’s make it loud.”</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Social Links</h4>
+        <div class="social-links">
+          <a href="https://www.instagram.com/djdivyan/" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram (@djdivyan)</a>
+          <a href="https://wa.me/918015407748" target="_blank" rel="noopener noreferrer" class="social-pill">WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Direct Contact</h4>
+        <ul class="contact-list">
+          <li><span>Email:</span> <a href="mailto:ddivyan283@gmail.com">ddivyan283@gmail.com</a></li>
+          <li><span>Phone / WhatsApp:</span> <a href="tel:+918015407748">+91 8015407748</a></li>
+          <li><span>Based In:</span> Chennai • Weddings, Culturals, Club &amp; Corporate</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 DJ Divyan. All rights reserved.</span>
+      <span class="mono-tag">CHENNAI • LIVE DJ &amp; SOUND</span>
+    </div>
+  </footer>
+
+  <!-- Owner PIN Modal -->
+  <div class="modal-backdrop" id="pinModal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="pinModalTitle">
+      <h3 id="pinModalTitle">Unlock Owner Calendar</h3>
+      <p id="pinModalDesc">Enter DJ Divyan’s owner PIN to edit green (Available) and red (Booked) dates and manage booking requests.</p>
+      <form id="pinForm">
+        <input type="password" id="pinInput" placeholder="Enter PIN" autocomplete="off" required />
+        <p class="pin-error" id="pinError" hidden>Incorrect PIN. Please try again.</p>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary" id="pinCancelBtn">Cancel</button>
+          <button type="submit" class="btn btn-primary" id="pinSubmitBtn">Unlock</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal for Event Photos -->
+  <div class="modal-backdrop" id="lightboxModal" hidden>
+    <div class="lightbox-box" role="dialog" aria-modal="true">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close Preview">&times;</button>
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
